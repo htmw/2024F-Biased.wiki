@@ -164,6 +164,10 @@ SkinLens is a web based application that has highly trained deep-learning models
 <br />1b. [Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Sprint%200%20Presentation.pptx)
 <br />
 
+## Sprint Burndown Charts and Completed Tasks
+### Sprint 0
+1. [Completed Tasks](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Sprint0%20Completed%20Tasks.png)
+
 ## Retrospectives
 
 ### Sprint 0
