@@ -7,7 +7,7 @@ Team email: <a href="mailto:skinlensbiased@gmail.com">skinlensbiased@gmail.com <
 
 # Project Description
 
-SkinLens is a web based application that has highly trained deep-learning models that classifies images and text based symptoms to provide accurate diagnosis of skin conditions and recommend treatments. It is for patients who wants to quickly access their skin conditions and for dermatologists who wants to quickly access patient’s skin conditions, Unlike the traditional visual inspections, SkinLens uses both image and symptoms analysis and offers more accurate results. 
+SkinLens is a web based application that has highly trained deep-learning models that classifies images and text based symptoms to provide accurate diagnosis of skin conditions and recommend treatments. It is for patients who wants to quickly access their skin conditions and for dermatologists who wants to quickly access patient’s skin conditions. Upload a image, type in the symptoms and get result on the fly. Unlike the traditional visual inspections, SkinLens uses both image and symptoms analysis and offers more accurate results resulting in faster and personalized care, reduced cost. 
 
 [Project Description as PDF](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Project%20Description.pdf) | [Project Description as Word Document](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Team%20Working%20Agreement.docx)
 
