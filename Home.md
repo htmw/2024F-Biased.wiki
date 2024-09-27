@@ -172,7 +172,7 @@ SkinLens is a web based application that has highly trained deep-learning models
 
 ### Sprint 0
 
-1. [Watch Sprint 0 Retrospective](https://www.youtube.com/watch?v=PMmOlas7HPQ&t=3144s) | [Click here to download mp4 File]()
+1. [Watch Sprint 0 Retrospective](https://www.youtube.com/watch?v=PMmOlas7HPQ&t=3144s) | [Click here to download mp4 File](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Sprint%200%20Retrospective.MP4)
 
 ***
 
