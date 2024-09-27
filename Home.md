@@ -94,7 +94,7 @@ SkinLens is a web based application that has highly trained deep-learning models
     </td>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/hugging%20face.png" title="Keras" alt="Keras" width="90" height="70"/>
-      <br />Keras
+      <br />Hugging Face
     </td>
   </tr>
 </table>
