@@ -48,9 +48,7 @@ SkinLens is a web based application that has highly trained deep-learning models
 
 ***
 
-# Languages and Tools
-
-## Programming Languages and Frameworks
+## Languages and Tools
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
