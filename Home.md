@@ -169,7 +169,9 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=s20--7EhIWM) | [Click here to download mp4 File](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Presentations/Sprint%201%20Presentation.mp4)
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Powerpoint_Presentations/Sprint%201%20Presentation.pdf)
 <br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Biased/blob/master/Documents/Powerpoint_Presentations/Sprint%201%20Presentation.pptx)
-<br />
+<br />1c. [Watch Sprint 1 Demo](https://www.youtube.com/watch?v=0r3lj6nCE0A) | [Click here to download mp4 file](https://github.com/htmw/2024F-Biased/tree/master/Documents/Videos/Demos)
+<br />1d. [Sprint 1 Front-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/frontend) | [Sprint 1 Back-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/flask-server)
+
 
 ***
 ## Sprint Burndown Charts and Completed Tasks
