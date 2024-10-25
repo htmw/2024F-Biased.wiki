@@ -9,8 +9,7 @@ Team email: <a href="mailto:skinlensbiased@gmail.com">skinlensbiased@gmail.com <
 
 SkinLens is a web-based platform designed to provide fast and accurate diagnoses for skin conditions using deep learning. The platform is intended for patients who want quick access to their diagnosis and treatment recommendations, as well as for dermatologists who need efficient access to patient reports. Unlike traditional methods that rely solely on visual inspections, SkinLens utilizes an advanced image-based deep learning model to offer precise predictions and treatment suggestions. One of the key features is real-time consultation with dermatologists, allowing patients to receive personalized care directly through the platform. SkinLens offers several benefits, including improved diagnostic accuracy, faster and more personalized care, greater accessibility, cost reduction, and real-time access to professional consultations.
 
-[Project Description as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Project_Description/Project%20Description.pdf)| [Project Description as Word Document](https://github.com/htmw/2024F-Biased/blob/master/Documents/Project_Description/Project%20Description.docx)
-
+[Project Description as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Project_Description/Project%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Biased/blob/master/Documents/Project_Description/Project%20Description.docx">Download Project Description as Word Document</a>
 
 ***
 
@@ -175,14 +174,28 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 [Team Working Agreement as PDF](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Team%20Working%20Agreement.pdf) | [Team Working Agreement as Word Document](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Team%20Working%20Agreement.docx)
 
 ***
+## Diagrams
+[Architecture Diagram](https://github.com/htmw/2024F-Biased/blob/master/Documents/Diagrams/SkinLens%20architecture.drawio.png)
+<br/>
+[Sequence Diagram](https://github.com/htmw/2024F-Biased/blob/master/Documents/Diagrams/SkinLens%20Sequence%20Diagram.jpg)
+<br/>
+[Context Diagram](https://github.com/htmw/2024F-Biased/blob/master/Documents/Diagrams/SkinLens%20Context%20Diagram.drawio.png)
+<br/>
+[ER Diagram](https://github.com/htmw/2024F-Biased/blob/master/Documents/Diagrams/SkinLens%20ERD.drawio.png)
+<br/>
+[State Diagram](https://github.com/htmw/2024F-Biased/blob/master/Documents/Diagrams/SkinLens%20State%20Diagram.drawio.png)
+<br/>
+[Class Diagram](https://github.com/htmw/2024F-Biased/blob/master/Documents/Diagrams/SkinLens%20class%20diagram.jpg)
+<br/>
+[Concept Diagram](https://github.com/htmw/2024F-Biased/blob/master/Documents/Diagrams/SkinLens%20Conceptual%20Diagram.drawio.png)
+***
 
 # Additional Project Artifacts
 
 ## Product Personas
 
-[Patient](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Persona%201%20Patient.pdf)
+[Patient](https://github.com/htmw/2024F-Biased/blob/master/Documents/Personas/Patient.pdf)
 <br/>
-[Parent](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Persona%202%20Parent.pdf)
+[Parent](https://github.com/htmw/2024F-Biased/blob/master/Documents/Personas/Parent.pdf)
 <br/> 
-[Dermatologist](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Persona%203%20Dermatologist.pdf)
-
+[Dermatologist](https://github.com/htmw/2024F-Biased/blob/master/Documents/Personas/Doctor.pdf)
