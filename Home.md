@@ -1,5 +1,5 @@
 # SkinLens Wiki - Pace University Capstone Project
-<img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/logo.png" width="200" height="200"><br>
+<img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Logo/logo.png" width="200" height="200"><br>
 
 Team email: <a href="mailto:skinlensbiased@gmail.com">skinlensbiased@gmail.com </a> 
 
@@ -7,9 +7,9 @@ Team email: <a href="mailto:skinlensbiased@gmail.com">skinlensbiased@gmail.com <
 
 # Project Description
 
-SkinLens is a web based application that has highly trained deep-learning models that classifies images and text based symptoms to provide accurate diagnosis of skin conditions and recommend treatments. It is for patients who wants to quickly access their skin conditions and for dermatologists who wants to quickly access patient’s skin conditions. Upload a image, type in the symptoms and get result on the fly. Unlike the traditional visual inspections, SkinLens uses both image and symptoms analysis and offers more accurate results resulting in faster and personalized care, reduced cost. 
+SkinLens is a web-based platform designed to provide fast and accurate diagnoses for skin conditions using deep learning. The platform is intended for patients who want quick access to their diagnosis and treatment recommendations, as well as for dermatologists who need efficient access to patient reports. Unlike traditional methods that rely solely on visual inspections, SkinLens utilizes an advanced image-based deep learning model to offer precise predictions and treatment suggestions. One of the key features is real-time consultation with dermatologists, allowing patients to receive personalized care directly through the platform. SkinLens offers several benefits, including improved diagnostic accuracy, faster and more personalized care, greater accessibility, cost reduction, and real-time access to professional consultations.
 
-[Project Description as PDF](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Project%20Description.pdf) | [Project Description as Word Document](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Team%20Working%20Agreement.docx)
+[Project Description as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Project_Description/Project%20Description.pdf| [Project Description as Word Document](https://github.com/htmw/2024F-Biased/blob/master/Documents/Project_Description/Project%20Description.docx)
 
 
 ***
@@ -18,33 +18,39 @@ SkinLens is a web based application that has highly trained deep-learning models
 <table style="width:100%; border-collapse: collapse;">
   <tr>
     <td align="center" valign="center" style="padding: 10px;">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/Zaid.jpg" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Team_Members/Zaid.jpg" width="200" height="250" style="object-fit: cover;">
       <br />Mohammad Zaid<br>(<a href="mailto:zm95588np@pace.edu">zm95588n@pace.edu </a>)(<a href="mailto:zaidakhtar313@gmail.com">zaidakhtar@gmail.com</a>)<br />Team Leader/Developer<br>
     </td> 
     <td align="center" valign="center" style="padding: 10px;">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/Lesley.jpg" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Team_Members/Lesley.jpg" width="200" height="250" style="object-fit: cover;">
       <br />Zhuowen Yan<br>(<a href="mailto:zy05602n@pace.edu">zy05602n@pace.edu</a>)(<a href="mailto:lesleyyan19@gmail.com">lesleyyan19@gmail.com</a>)<br />Scrum Master/Developer<br>
     </td>
     <td align="center" valign="center" style="padding: 10px;">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/Pujitha.jpg" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Team_Members/Pujitha.jpg" width="200" height="250" style="object-fit: cover;">
       <br />Naganjali Pujitha<br>(<a href="mailto:nk26971n@pace.edu">nk26971n@pace.edu</a>)(<a href="mailto:Pujitha.k7891@gmail.com">Pujitha.k7891@gmail.com</a>)<br />DBA/Developer<br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="center" style="padding: 10px;">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/Tanzil.jpeg" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Team_Members/Tanzil.jpeg" width="200" height="250" style="object-fit: cover;">
       <br />Mohammed Tanzil<br>(<a href="mailto:tm78458n@pace.edu">tm78458n@pace.edu </a>)(<a href="mailto:tanzilbilal629@gmail.com">tanzilbilal629@gmail.com</a>)<br />Developer/Tester<br>
     </td>
     <td align="center" valign="center" style="padding: 10px;">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/Bangling.jpg" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Team_Members/Bangling.jpg" width="200" height="250" style="object-fit: cover;">
       <br />Bangling Yin<br />(<a href="mailto:by16496n@pace.edu">by16496n@pace.edu</a>)(<a href="mailto:banglingyin908@gmail.com">banglingyin908@gmail.com</a>)<br />Developer<br>
     </td>
     <td align="center" valign="center" style="padding: 10px;">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/Abhi.jpg" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Team_Members/Abhi.jpg" width="200" height="250" style="object-fit: cover;">
       <br />Abhikumar Patel<br>(<a href="ap18496n@pace.edu">ap18496n@pace.edu</a>)(<a href="Abhipatel9066@gmail.com">Abhipatel9066@gmail.com</a>)<br />Developer/Tester<br>
     </td> 
   </tr>
 </table>
+
+***
+# Project Design
+
+## Brainstorming Design
+<img src="" width="300" height="200">
 
 ***
 
@@ -55,30 +61,30 @@ SkinLens is a web based application that has highly trained deep-learning models
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/JS.jpg" title="JS" alt="JS" width="90" height="70"/>
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/javascript.jpg" title="JS" alt="JS" width="90" height="70"/>
       <br />JavaScript
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/react.jpg" title="React" alt="React" width="90" height="70"/>
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/react.jpg" title="React" alt="React" width="90" height="70"/>
       <br />React
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/tailwindcss.jpg" title="Tailwind CSS" alt=Tailwind CSS" width="90" height="70"/>
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/tailwindcss.jpg" title="Tailwind CSS" alt=Tailwind CSS" width="90" height="70"/>
       <br />Tailwind CSS
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/nodejs.jpg" title="NodeJS" alt=NodeJS" width="90" height="70"/>
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/node.jpg" title="NodeJS" alt=NodeJS" width="90" height="70"/>
       <br />NodeJS
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/python.jpg" title="Python" alt="Python" width="90" height="70"/>
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/python.jpg" title="Python" alt="Python" width="90" height="70"/>
       <br />Python
     </td>
   </tr>
 
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/flask.jpg" title="Flask" alt="Flask" width="90" height="70"/>
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/flask.jpg" title="Flask" alt="Flask" width="90" height="70"/>
       <br />Flask
     </td>  
   </tr>
@@ -89,12 +95,8 @@ SkinLens is a web based application that has highly trained deep-learning models
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/tensorflow.jpg" title="TensorFlow" alt="TensorFlow" width="90" height="70"/>
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/tensorflow.jpg" title="TensorFlow" alt="TensorFlow" width="90" height="70"/>
       <br />TensorFlow
-    </td>
-    <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/hugging%20face.png" title="Keras" alt="Keras" width="90" height="70"/>
-      <br />Hugging Face
     </td>
   </tr>
 </table>
@@ -104,16 +106,8 @@ SkinLens is a web based application that has highly trained deep-learning models
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/mongodb.jpg" title="Firebase" alt="Firebase" width="90" height="70"/>
-      <br />MongoDB
-    </td>
-    <td align="center" valign="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg" title="Firebase" alt="Firebase" width="90" height="70"/>
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/Firebase.jpg" title="Firebase" alt="Firebase" width="90" height="70"/>
       <br />Firebase
-    </td>
-    <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/aws.jpg" title="Firebase" alt="Firebase" width="90" height="70"/>
-      <br />AWS
     </td>
   </tr>
 </table>
@@ -123,29 +117,29 @@ SkinLens is a web based application that has highly trained deep-learning models
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/slack.jpg" height="70" width="90"/>
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/slack.jpg" height="70" width="90"/>
       <br />Slack
     </td> 
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/vscode.jpg" title="VSCode" alt="VSCode" width="90" height="70"/>
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/vscode.jpg" title="VSCode" alt="VSCode" width="90" height="70"/>
       <br />VSCode
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/hoppscotch.jpg" title="VSCode" alt="VSCode" width="90" height="70" />
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/hoppscotch.jpg" title="VSCode" alt="VSCode" width="90" height="70" />
       <br />Hoppscotch
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/jira.jpg" title="VSCode" alt="VSCode" width="90" height="70" />
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/jira.jpg" title="VSCode" alt="VSCode" width="90" height="70" />
       <br />Jira
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/docker.jpg" title="Docker" alt="Docker" width="90" height="70" />
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/docker.jpg" title="Docker" alt="Docker" width="90" height="70" />
       <br />Docker
     </td>
   </tr>
   <tr>
   <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/images/googlecolab.jpg" title="Docker" alt="Docker" width="90" height="70"/>
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/googlecollab.jpg" title="Docker" alt="Docker" width="90" height="70"/>
       <br />GoogleColab
     </td>
   </tr>
