@@ -1,7 +1,9 @@
 # SkinLens Wiki - Pace University Capstone Project
 <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Logo/logo.png" width="200" height="200"><br>
 
-Team email: <a href="mailto:skinlensbiased@gmail.com">skinlensbiased@gmail.com </a> 
+Team email: <a href="mailto:skinlensbiased@gmail.com">skinlensbiased@gmail.com </a>
+<br/> 
+<a href="mailto:team-biased@googlegroups.com">Send an email to Team Biased!</a>
 
 ***
 
@@ -222,16 +224,17 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 [Parent](https://github.com/htmw/2024F-Biased/blob/master/Documents/Personas/Parent.pdf)
 <br/> 
 [Dermatologist](https://github.com/htmw/2024F-Biased/blob/master/Documents/Personas/Doctor.pdf)
+<br/>
 
 ## Product User Stories and Acceptance Criteria
 [View Product User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Product_Backlog/User%20Stories%20and%20Acceptance%20Criteria.pdf) | [Download User Stories and Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024F-Biased/blob/master/Documents/Product_Backlog/User%20Stories%20and%20Acceptance%20Criteria.xlsx)
-
+<br/>
 ## User Stories and Acceptance Criteria Sprint wise
 
 ### Sprint 1
 
 [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Product_Backlog/Sprint%201/Sprint%201%20User%20Stories.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024F-Biased/blob/master/Documents/Product_Backlog/Sprint%201/Sprint%201%20User%20Stories.xlsx)
-
+<br/>
 ## Application Test Cases
 
 ### Sprint 1
