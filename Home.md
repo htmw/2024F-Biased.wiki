@@ -155,7 +155,6 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 0. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=vf20x-3WGjs&t=3s) | [Click here to download mp4 File](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Sprint%200%20Presentation%20video.mp4)
 <br />0a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Sprint%200%20Presentation.pdf)
 <br />0b. [Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Sprint%200%20Presentation.pptx)
-<br />
 
 ### Sprint 1
 
@@ -218,7 +217,7 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 <br/> 
 [Dermatologist](https://github.com/htmw/2024F-Biased/blob/master/Documents/Personas/Doctor.pdf)
 
-##Product User Stories and Acceptance Criteria
+## Product User Stories and Acceptance Criteria
 [View Product User Stories and Acceptance Criteria Spreadsheet as PDF]() | [Download User Stories and Acceptance Criteria as Excel Workbook]()
 
 ## User Stories and Acceptance Criteria Sprint wise
