@@ -182,6 +182,11 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 1. [Sprint 1 Burndown Chart](https://github.com/htmw/2024F-Biased/blob/master/Documents/Burndown_Charts/Sprint%201%20Burndown%20Chart.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/2024F-Biased/blob/master/Documents/Completed%20Tasks/Sprint%201%20Completed%20Tasks.jpg)
 
 ***
+## Sprint Planning
+### Sprint 1
+1. [Watch Deliverable 1 Sprint Planning Video](https://www.youtube.com/watch?v=OIwdQTthExA) | [Click here to download mp4 file](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Planning/SkinLens%20Sprint%201%20Planning.mp4)
+
+***
 ## Retrospectives
 
 ### Sprint 0
