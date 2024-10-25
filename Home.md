@@ -3,7 +3,7 @@
 
 Team email: <a href="mailto:skinlensbiased@gmail.com">skinlensbiased@gmail.com </a>
 <br/> 
-<a href="mailto:team-biased@googlegroups.com">Send an email to Team Biased!</a>
+Send email to team members: <a href="mailto:team-biased@googlegroups.com">Send an email to Team Biased!</a>
 
 ***
 
