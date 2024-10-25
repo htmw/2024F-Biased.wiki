@@ -49,7 +49,7 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 # Project Design
 
 ## Brainstorming Design
-<img src="" width="300" height="200">
+<img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Project%20Design/Home%20Page%20Design.jpg" width="300" height="200">
 
 ***
 
@@ -96,6 +96,12 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/tensorflow.jpg" title="TensorFlow" alt="TensorFlow" width="90" height="70"/>
       <br />TensorFlow
+    </td>
+  </tr>
+<tr>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/keras.jpg" title="TensorFlow" alt="TensorFlow" width="90" height="70"/>
+      <br />Keras
     </td>
   </tr>
 </table>
@@ -152,15 +158,15 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 ### Sprint 0
 
-0. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=vf20x-3WGjs&t=3s) | [Click here to download mp4 File](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Sprint%200%20Presentation%20video.mp4)
-<br />0a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Sprint%200%20Presentation.pdf)
-<br />0b. [Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Sprint%200%20Presentation.pptx)
+0. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=vf20x-3WGjs&t=534s) | [Click here to download mp4 File](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Presentations/Sprint%200%20Presentation%20video.mp4)
+<br />0a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Powerpoint_Presentations/Sprint%200%20Presentation.pdf)
+<br />0b. [Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Biased/blob/master/Documents/Powerpoint_Presentations/Sprint%200%20Presentation.pptx)
 
 ### Sprint 1
 
-1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=s20--7EhIWM) | [Click here to download mp4 File](link)
-<br />1a. [View Deliverable 1 Presentation Slides as PDF](link pdf)
-<br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](link pptx)
+1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=s20--7EhIWM) | [Click here to download mp4 File](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Presentations/Sprint%201%20Presentation.mp4)
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Powerpoint_Presentations/Sprint%201%20Presentation.pdf)
+<br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Biased/blob/master/Documents/Powerpoint_Presentations/Sprint%201%20Presentation.pptx)
 <br />
 
 ***
@@ -171,24 +177,24 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 ### Sprint 1
 
-1. [Sprint 1 Burndown Chart]() | [Sprint 1 Completed Tasks]()
+1. [Sprint 1 Burndown Chart](https://github.com/htmw/2024F-Biased/blob/master/Documents/Burndown_Charts/Sprint%201%20Burndown%20Chart.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/2024F-Biased/blob/master/Documents/Completed%20Tasks/Sprint%201%20Completed%20Tasks.jpg)
 
 ***
 ## Retrospectives
 
 ### Sprint 0
 
-0. [Watch Sprint 0 Retrospective](https://www.youtube.com/watch?v=PMmOlas7HPQ&t=3144s) | [Click here to download mp4 File](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Sprint%200%20Retrospective.MP4)
+0. [Watch Sprint 0 Retrospective](https://www.youtube.com/watch?v=PMmOlas7HPQ&t=2707s) | [Click here to download mp4 File](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Retrospectives/Sprint%200%20Retrospective.MP4)
 
 ### Sprint 1
 
-1. [Watch Sprint 1 Retrospective]() | [Click here to download mp4 File]()
+1. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=8ckilUnAdDU) | [Click here to download mp4 File](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Retrospectives/Sprint%201%20Retrospective.mp4)
 
 ***
 
 ## Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Team%20Working%20Agreement.pdf) | [Team Working Agreement as Word Document](https://github.com/htmw/2024F-Biased/blob/master/Sprint%200/Team%20Working%20Agreement.docx)
+[Team Working Agreement as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Team_Working_Agreement/Team%20Working%20Agreement.pdf) | [Team Working Agreement as Word Document](https://github.com/htmw/2024F-Biased/blob/master/Documents/Team_Working_Agreement/Team%20Working%20Agreement.docx)
 
 ***
 ## Diagrams
@@ -218,16 +224,16 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 [Dermatologist](https://github.com/htmw/2024F-Biased/blob/master/Documents/Personas/Doctor.pdf)
 
 ## Product User Stories and Acceptance Criteria
-[View Product User Stories and Acceptance Criteria Spreadsheet as PDF]() | [Download User Stories and Acceptance Criteria as Excel Workbook]()
+[View Product User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Product_Backlog/User%20Stories%20and%20Acceptance%20Criteria.pdf) | [Download User Stories and Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024F-Biased/blob/master/Documents/Product_Backlog/User%20Stories%20and%20Acceptance%20Criteria.xlsx)
 
 ## User Stories and Acceptance Criteria Sprint wise
 
 ### Sprint 1
 
-[View User Stories and Acceptance Criteria Spreadsheet as PDF]() | [Download User Stories as Excel Workbook]()
+[View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Product_Backlog/Sprint%201/Sprint%201%20User%20Stories.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024F-Biased/blob/master/Documents/Product_Backlog/Sprint%201/Sprint%201%20User%20Stories.xlsx)
 
 ## Application Test Cases
 
 ### Sprint 1
 
-[View Test Cases as PDF]() | [Download Test Cases as Excel Workbook]()
+[View Test Cases as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Application_Test_Cases/Sprint%201%20Test%20Cases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024F-Biased/blob/master/Documents/Application_Test_Cases/Sprint%201%20Test%20Cases.xlsx)
