@@ -99,9 +99,7 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
       <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/tensorflow.jpg" title="TensorFlow" alt="TensorFlow" width="90" height="70"/>
       <br />TensorFlow
     </td>
-  </tr>
-<tr>
-    <td align="center" valign="center">
+<td align="center" valign="center">
       <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/keras.jpg" title="TensorFlow" alt="TensorFlow" width="90" height="70"/>
       <br />Keras
     </td>
