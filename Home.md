@@ -211,7 +211,7 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 1. [Watch Deliverable 1 Sprint Planning Video](https://www.youtube.com/watch?v=OIwdQTthExA) | [Click here to download mp4 file](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Planning/SkinLens%20Sprint%201%20Planning.mp4)
 
 ### Sprint 2
-1. [Watch Deliverable 2 Sprint Planning Video](https://www.youtube.com/watch?v=_ITW_RZY7zA&t=6368s) | [Click here to download mp4 file]()
+1. [Watch Deliverable 2 Sprint Planning Video](https://www.youtube.com/watch?v=_ITW_RZY7zA&t=6368s) | [Click here to download mp4 file](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Planning/SkinLens-Sprint%202%20planning_2.zip)
 
 
 ***
