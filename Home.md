@@ -174,8 +174,7 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 ### Sprint 2
 
 2. [Watch Deliverable 2 Presentation Video]() | [Click here to download mp4 File]()
-<br />
-2a. [View Deliverable 2 Presentation Slides as PDF]()
+<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
 <br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint]()
 <br />2c. [Watch Sprint 2 Demo]() | [Click here to download mp4 file]()
 <br />2d. [Sprint 2 Front-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/frontend) | [Sprint 2 Back-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/flask-server)
