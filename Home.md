@@ -227,7 +227,7 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 ### Sprint 2
 
-1. [Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=ADnuD_MGYsA&t=4s) | [Click here to download mp4 File]()
+1. [Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=ADnuD_MGYsA&t=4s) | [Click here to download mp4 File](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Retrospectives/Sprint%202%20retrospective_2.mp4)
 
 ***
 
