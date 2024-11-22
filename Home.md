@@ -171,6 +171,14 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 <br />1d. [Watch Sprint 1 Demo](https://www.youtube.com/watch?v=0r3lj6nCE0A) | [Click here to download mp4 file](https://github.com/htmw/2024F-Biased/tree/master/Documents/Videos/Demos)
 <br />1e. [Sprint 1 Front-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/frontend) | [Sprint 1 Back-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/flask-server)
 
+### Sprint 2
+
+2. [Watch Deliverable 2 Presentation Video]() | [Click here to download mp4 File]()
+<br />
+2a. [View Deliverable 2 Presentation Slides as PDF]()
+<br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint]()
+<br />2c. [Watch Sprint 2 Demo]() | [Click here to download mp4 file]()
+<br />2d. [Sprint 2 Front-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/frontend) | [Sprint 2 Back-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/flask-server)
 
 ***
 ## Sprint Burndown Charts and Completed Tasks
@@ -182,10 +190,18 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 1. [Sprint 1 Burndown Chart](https://github.com/htmw/2024F-Biased/blob/master/Documents/Burndown_Charts/Sprint%201%20Burndown%20Chart.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/2024F-Biased/blob/master/Documents/Completed%20Tasks/Sprint%201%20Completed%20Tasks.jpg)
 
+### Sprint 2
+
+1. [Sprint 2 Burndown Chart]() | [Sprint 2 Completed Tasks]()
+
 ***
 ## Sprint Planning
 ### Sprint 1
 1. [Watch Deliverable 1 Sprint Planning Video](https://www.youtube.com/watch?v=OIwdQTthExA) | [Click here to download mp4 file](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Planning/SkinLens%20Sprint%201%20Planning.mp4)
+
+### Sprint 2
+1. [Watch Deliverable 2 Sprint Planning Video]() | [Click here to download mp4 file]()
+
 
 ***
 ## Retrospectives
@@ -197,6 +213,10 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 ### Sprint 1
 
 1. [Watch Sprint 1 Retrospective](https://www.youtube.com/watch?v=8ckilUnAdDU) | [Click here to download mp4 File](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Retrospectives/Sprint%201%20Retrospective.mp4)
+
+### Sprint 2
+
+1. [Watch Sprint 2 Retrospective]() | [Click here to download mp4 File]()
 
 ***
 
@@ -241,8 +261,18 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Product_Backlog/Sprint%201/Sprint%201%20User%20Stories.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024F-Biased/blob/master/Documents/Product_Backlog/Sprint%201/Sprint%201%20User%20Stories.xlsx)
 <br/>
+
+### Sprint 2
+
+[View User Stories and Acceptance Criteria Spreadsheet as PDF]() | [Download User Stories as Excel Workbook]()
+<br/>
+
 ## Application Test Cases
 
 ### Sprint 1
 
 [View Test Cases as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Application_Test_Cases/Sprint%201%20Test%20Cases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024F-Biased/blob/master/Documents/Application_Test_Cases/Sprint%201%20Test%20Cases.xlsx)
+
+### Sprint 2
+
+[View Test Cases as PDF]() | [Download Test Cases as Excel Workbook]()
