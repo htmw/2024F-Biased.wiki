@@ -158,8 +158,8 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 ### SkinLens Technical Paper
 
-1. [View Technical Paper as PDF]()
-2. [Download Technical Paper as Word Document]()
+1. [View Technical Paper as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Technical%20Paper/SkinLens%20Technical%20Paper.pdf)
+2. [Download Technical Paper as Word Document](https://github.com/htmw/2024F-Biased/blob/master/Documents/Technical%20Paper/SkinLens%20Technical%20Paper.docx)
 
  
 ***
@@ -185,10 +185,10 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 ### Sprint 2
 
-2. [Watch Deliverable 2 Presentation Video]() | [Click here to download mp4 File]()
-<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
-<br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint]()
-<br />2c. [Watch Sprint 2 Demo]() | [Click here to download mp4 file]()
+2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=XetLzm3_QXc) | [Click here to download mp4 File]()
+<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Powerpoint_Presentations/Sprint%202%20Presentation.pdf)
+<br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Biased/blob/master/Documents/Powerpoint_Presentations/Sprint%202%20Presentation.pptx)
+<br />2c. [Watch Sprint 2 Demo](https://www.youtube.com/watch?v=5YqAhwo2MSc&t=6s) | [Click here to download mp4 file](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Demos/Sprint%202%20Demo.mp4)
 <br />2d. [Sprint 2 Front-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/frontend) | [Sprint 2 Back-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/flask-server)
 
 ***
@@ -203,7 +203,7 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 ### Sprint 2
 
-1. [Sprint 2 Burndown Chart]() | [Sprint 2 Completed Tasks]()
+1. [Sprint 2 Burndown Chart](https://github.com/htmw/2024F-Biased/blob/master/Documents/Burndown_Charts/Sprint%202%20Burndown%20Chart.jpeg) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024F-Biased/blob/master/Documents/Completed%20Tasks/Sprint%202%20Completed%20Tasks.jpeg)
 
 ***
 ## Sprint Planning
@@ -211,7 +211,7 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 1. [Watch Deliverable 1 Sprint Planning Video](https://www.youtube.com/watch?v=OIwdQTthExA) | [Click here to download mp4 file](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Planning/SkinLens%20Sprint%201%20Planning.mp4)
 
 ### Sprint 2
-1. [Watch Deliverable 2 Sprint Planning Video]() | [Click here to download mp4 file]()
+1. [Watch Deliverable 2 Sprint Planning Video](https://www.youtube.com/watch?v=_ITW_RZY7zA&t=6368s) | [Click here to download mp4 file]()
 
 
 ***
@@ -227,7 +227,7 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 ### Sprint 2
 
-1. [Watch Sprint 2 Retrospective]() | [Click here to download mp4 File]()
+1. [Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=ADnuD_MGYsA&t=4s) | [Click here to download mp4 File]()
 
 ***
 
@@ -275,7 +275,7 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 ### Sprint 2
 
-[View User Stories and Acceptance Criteria Spreadsheet as PDF]() | [Download User Stories as Excel Workbook]()
+[View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Product_Backlog/Sprint%202/Sprint%202%20User%20Stories%20and%20Acceptance%20Criteria.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024F-Biased/blob/master/Documents/Product_Backlog/Sprint%202/Sprint%202%20User%20Stories%20and%20Acceptance%20Criteria.xlsx)
 <br/>
 
 ## Application Test Cases
@@ -286,4 +286,4 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 ### Sprint 2
 
-[View Test Cases as PDF]() | [Download Test Cases as Excel Workbook]()
+[View Test Cases as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Application_Test_Cases/Sprint%202%20Test%20Cases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024F-Biased/blob/master/Documents/Application_Test_Cases/Sprint%202%20Test%20Cases.xlsx)
