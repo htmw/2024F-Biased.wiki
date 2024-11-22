@@ -149,6 +149,18 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
     </td>
   </tr>
 </table>
+
+***
+
+# SkinLens Final Application Artifacts
+
+## Application Manuals
+
+### SkinLens Technical Paper
+
+1. [View Technical Paper as PDF]()
+2. [Download Technical Paper as Word Document]()
+
  
 ***
 
