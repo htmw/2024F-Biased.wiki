@@ -213,8 +213,8 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 ### Sprint 3
 
 3. [Watch Deliverable 3 Presentation Video]() | [Click here to download mp4 File]()
-<br />3a. [View Deliverable 3 Presentation Slides as PDF]()
-<br />3b. [Download Deliverable 3 Presentation Slides as PowerPoint]()
+<br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Powerpoint_Presentations/Sprint%203%20Presentation.pdf)
+<br />3b. [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Biased/blob/master/Documents/Powerpoint_Presentations/Sprint%203%20Presentation.pptx)
 <br />3c. [Watch MVP Demo]() | [Click here to download mp4 file]()
 <br />3d. [MVP Front-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/frontend) | [MVP Back-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/flask-server)
 
@@ -234,7 +234,7 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 ### Sprint 3
 
-1. [Sprint 3 Burndown Chart]() | [Sprint 3 Completed Tasks]()
+1. [Sprint 3 Burndown Chart](https://github.com/htmw/2024F-Biased/blob/master/Documents/Burndown_Charts/Sprint%203%20Burndown%20Chart.png) | [Sprint 3 Completed Tasks](https://github.com/htmw/2024F-Biased/blob/master/Documents/Completed%20Tasks/Sprint%203%20Completed%20Tasks%2001.png)
 
 ***
 ## Sprint Planning
@@ -276,15 +276,15 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 ## Diagrams
 [Architecture Diagram](https://github.com/htmw/2024F-Biased/blob/master/Documents/Diagrams/SkinLens%20architecture.drawio.png)
 <br/>
-[Sequence Diagram](https://github.com/htmw/2024F-Biased/blob/master/Documents/Diagrams/SkinLens%20Sequence%20Diagram.jpg)
+[Sequence Diagram](https://github.com/htmw/2024F-Biased/blob/master/Documents/Diagrams/SkinLens%20Sequence%20Diagram.png)
 <br/>
 [Context Diagram](https://github.com/htmw/2024F-Biased/blob/master/Documents/Diagrams/SkinLens%20Context%20Diagram.drawio.png)
 <br/>
-[ER Diagram](https://github.com/htmw/2024F-Biased/blob/master/Documents/Diagrams/SkinLens%20ERD.drawio.png)
+[ER Diagram](https://github.com/htmw/2024F-Biased/blob/master/Documents/Diagrams/SkinLens%20ER%20Diagram.png)
 <br/>
-[State Diagram](https://github.com/htmw/2024F-Biased/blob/master/Documents/Diagrams/SkinLens%20State%20Diagram.drawio.png)
+[State Diagram](https://github.com/htmw/2024F-Biased/blob/master/Documents/Diagrams/Skinlens%20State%20Diagram.png)
 <br/>
-[Class Diagram](https://github.com/htmw/2024F-Biased/blob/master/Documents/Diagrams/SkinLens%20class%20diagram.jpg)
+[Class Diagram](https://github.com/htmw/2024F-Biased/blob/master/Documents/Diagrams/SkinLens%20Class%20Diagram.png)
 <br/>
 [Concept Diagram](https://github.com/htmw/2024F-Biased/blob/master/Documents/Diagrams/SkinLens%20Conceptual%20Diagram.drawio.png)
 ***
@@ -317,7 +317,7 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 ### Sprint 3
 
-[View User Stories and Acceptance Criteria Spreadsheet as PDF]() | [Download User Stories as Excel Workbook]()
+[View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Product_Backlog/Sprint%203/Sprint%203%20User%20Stories%20and%20Acceptance%20Criteria.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024F-Biased/blob/master/Documents/Product_Backlog/Sprint%203/Sprint%203%20User%20Stories%20and%20Acceptance%20Criteria.xlsx)
 <br/>
 
 ## Application Test Cases
