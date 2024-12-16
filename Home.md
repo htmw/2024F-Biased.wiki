@@ -149,7 +149,7 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
       <br />GoogleColab
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/GCP.png" height="70" width="90"/>
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/GCP.jpgg" height="70" width="90"/>
       <br />GCP
     </td>
   </tr>
@@ -160,14 +160,14 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 # SkinLens Final Application Artifacts
 
 ## Final MVP Demo
-[Watch MVP Demo Video]() | [Download MVP Demo Video]()
+[Watch MVP Demo Video](https://www.youtube.com/watch?v=wyZK9CwHo94) | [Download MVP Demo Video](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Demos/SkinLens%20Final%20Demo%20-%20Your%20personal%20Dermatologist..mp4)
 
 ## Application Manuals
 
 ### User Manual
 
-1. [View User Manual as PDF]()
-2. [Download User Manual as Word Document]()
+1. [View User Manual as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/User%20Manual/SkinLens%20User%20Manual.pdf)
+2. [Download User Manual as Word Document](https://github.com/htmw/2024F-Biased/blob/master/Documents/User%20Manual/SkinLens%20User%20Manual.docx)
 
 ### Deployment Manual
 
@@ -216,10 +216,10 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 ### Sprint 3
 
-3. [Watch Deliverable 3 Presentation Video]() | [Click here to download mp4 File]()
+3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=IEW83BWfO6g) | [Click here to download mp4 File](https://github.com/htmw/2024F-Biased/tree/master/Documents/Videos/Presentations/Sprint%203%20Presentation)
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Powerpoint_Presentations/Sprint%203%20Presentation.pdf)
 <br />3b. [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Biased/blob/master/Documents/Powerpoint_Presentations/Sprint%203%20Presentation.pptx)
-<br />3c. [Watch MVP Demo]() | [Click here to download mp4 file]()
+<br />3c. [Watch MVP Demo](https://www.youtube.com/watch?v=wyZK9CwHo94) | [Click here to download mp4 file](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Demos/SkinLens%20Final%20Demo%20-%20Your%20personal%20Dermatologist..mp4)
 <br />3d. [MVP Front-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/frontend) | [MVP Back-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/flask-server)
 
 ***
@@ -249,7 +249,7 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 1. [Watch Deliverable 2 Sprint Planning Video](https://www.youtube.com/watch?v=_ITW_RZY7zA&t=6368s) | [Click here to download mp4 file](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Planning/SkinLens-Sprint%202%20planning_2.zip)
 
 ### Sprint 3
-1. [Watch Deliverable 3 Sprint Planning Video]() | [Click here to download mp4 file]()
+1. [Watch Deliverable 3 Sprint Planning Video](https://www.youtube.com/watch?v=IF1wdPlevS0) | [Click here to download mp4 file](https://github.com/htmw/2024F-Biased/tree/master/Documents/Videos/Planning/Spint%203%20Planning)
 
 ***
 ## Retrospectives
@@ -268,7 +268,7 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 ### Sprint 3
 
-1. [Watch Sprint 3 Retrospective]() | [Click here to download mp4 File]()
+1. [Watch Sprint 3 Retrospective](https://www.youtube.com/watch?v=52RVEwTk-Og) | [Click here to download mp4 File](https://github.com/htmw/2024F-Biased/tree/master/Documents/Videos/Retrospectives/Sprint%203%20Retrospective)
 
 ***
 
