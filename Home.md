@@ -191,6 +191,14 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 <br />2c. [Watch Sprint 2 Demo](https://www.youtube.com/watch?v=5YqAhwo2MSc&t=6s) | [Click here to download mp4 file](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Demos/Sprint%202%20Demo.mp4)
 <br />2d. [Sprint 2 Front-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/frontend) | [Sprint 2 Back-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/flask-server)
 
+### Sprint 3
+
+3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=XetLzm3_QXc) | [Click here to download mp4 File](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Presentations/Sprint%202%20Presentation.mp4)
+<br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Powerpoint_Presentations/Sprint%202%20Presentation.pdf)
+<br />3b. [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Biased/blob/master/Documents/Powerpoint_Presentations/Sprint%202%20Presentation.pptx)
+<br />3c. [Watch Sprint 3 Demo](https://www.youtube.com/watch?v=5YqAhwo2MSc&t=6s) | [Click here to download mp4 file](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Demos/Sprint%202%20Demo.mp4)
+<br />3d. [Sprint 3 Front-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/frontend) | [Sprint 3 Back-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/flask-server)
+
 ***
 ## Sprint Burndown Charts and Completed Tasks
 
