@@ -176,8 +176,8 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 ### API Documentation
 
-1. [View API Documentation as PDF]()
-2. [Download API Documentation as Word Document]()
+1. [View API Documentation as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Technical%20Paper/SkinLens_API_Documentation.pdf)
+2. [Download API Documentation as Word Document](https://github.com/htmw/2024F-Biased/blob/master/Documents/Technical%20Paper/SkinLens_API_Documentation.docx)
 
 ### SkinLens Technical Paper
 
