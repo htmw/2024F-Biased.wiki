@@ -52,6 +52,8 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 ## Brainstorming Design
 <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Project%20Design/Home%20Page%20Design.jpg" width="300" height="200">
+<img src="xxxxxx" width="300" height="200">
+<img src="xxxxxx" width="300" height="200">
 
 ***
 
@@ -159,6 +161,21 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 ## Application Manuals
 
+### User Manual
+
+1. [View User Manual as PDF]()
+2. [Download User Manual as Word Document]()
+
+### Deployment Manual
+
+1. [View Deployment Manual as PDF]()
+2. [Download Deployment Manual as Word Document]()
+
+### API Documentation
+
+1. [View API Documentation as PDF]()
+2. [Download API Documentation as Word Document]()
+
 ### SkinLens Technical Paper
 
 1. [View Technical Paper as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Technical%20Paper/SkinLens%20Technical%20Paper.pdf)
@@ -196,11 +213,11 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 ### Sprint 3
 
-3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=XetLzm3_QXc) | [Click here to download mp4 File](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Presentations/Sprint%202%20Presentation.mp4)
-<br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Powerpoint_Presentations/Sprint%202%20Presentation.pdf)
-<br />3b. [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Biased/blob/master/Documents/Powerpoint_Presentations/Sprint%202%20Presentation.pptx)
-<br />3c. [Watch Sprint 3 Demo](https://www.youtube.com/watch?v=5YqAhwo2MSc&t=6s) | [Click here to download mp4 file](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Demos/Sprint%202%20Demo.mp4)
-<br />3d. [Sprint 3 Front-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/frontend) | [Sprint 3 Back-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/flask-server)
+3. [Watch Deliverable 3 Presentation Video]() | [Click here to download mp4 File]()
+<br />3a. [View Deliverable 3 Presentation Slides as PDF]()
+<br />3b. [Download Deliverable 3 Presentation Slides as PowerPoint]()
+<br />3c. [Watch MVP Demo]() | [Click here to download mp4 file]()
+<br />3d. [MVP Front-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/frontend) | [MVP Back-End Source Code](https://github.com/htmw/2024F-Biased/tree/master/flask-server)
 
 ***
 ## Sprint Burndown Charts and Completed Tasks
@@ -216,6 +233,10 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 1. [Sprint 2 Burndown Chart](https://github.com/htmw/2024F-Biased/blob/master/Documents/Burndown_Charts/Sprint%202%20Burndown%20Chart.jpeg) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024F-Biased/blob/master/Documents/Completed%20Tasks/Sprint%202%20Completed%20Tasks.jpeg)
 
+### Sprint 3
+
+1. [Sprint 3 Burndown Chart]() | [Sprint 3 Completed Tasks]()
+
 ***
 ## Sprint Planning
 ### Sprint 1
@@ -224,6 +245,8 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 ### Sprint 2
 1. [Watch Deliverable 2 Sprint Planning Video](https://www.youtube.com/watch?v=_ITW_RZY7zA&t=6368s) | [Click here to download mp4 file](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Planning/SkinLens-Sprint%202%20planning_2.zip)
 
+### Sprint 3
+1. [Watch Deliverable 3 Sprint Planning Video]() | [Click here to download mp4 file]()
 
 ***
 ## Retrospectives
@@ -239,6 +262,10 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 ### Sprint 2
 
 1. [Watch Sprint 2 Retrospective](https://www.youtube.com/watch?v=ADnuD_MGYsA&t=4s) | [Click here to download mp4 File](https://github.com/htmw/2024F-Biased/blob/master/Documents/Videos/Retrospectives/Sprint%202%20retrospective_2.mp4)
+
+### Sprint 3
+
+1. [Watch Sprint 3 Retrospective]() | [Click here to download mp4 File]()
 
 ***
 
@@ -289,6 +316,11 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Product_Backlog/Sprint%202/Sprint%202%20User%20Stories%20and%20Acceptance%20Criteria.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2024F-Biased/blob/master/Documents/Product_Backlog/Sprint%202/Sprint%202%20User%20Stories%20and%20Acceptance%20Criteria.xlsx)
 <br/>
 
+### Sprint 3
+
+[View User Stories and Acceptance Criteria Spreadsheet as PDF]() | [Download User Stories as Excel Workbook]()
+<br/>
+
 ## Application Test Cases
 
 ### Sprint 1
@@ -298,3 +330,7 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 ### Sprint 2
 
 [View Test Cases as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Application_Test_Cases/Sprint%202%20Test%20Cases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2024F-Biased/blob/master/Documents/Application_Test_Cases/Sprint%202%20Test%20Cases.xlsx)
+
+### Sprint 3
+
+[View Test Cases as PDF]() | [Download Test Cases as Excel Workbook]()
