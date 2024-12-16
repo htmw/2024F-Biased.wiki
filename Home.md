@@ -149,7 +149,7 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
       <br />GoogleColab
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/GCP.jpgg" height="70" width="90"/>
+      <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Technologies_and_Algorithms/GCP.jpg" height="70" width="90"/>
       <br />GCP
     </td>
   </tr>
