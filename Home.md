@@ -155,8 +155,7 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 # SkinLens Final Application Artifacts
 
 ## Final MVP Demo
-[Watch MVP Demo Video]()
-[Download MVP Demo Video]()
+[Watch MVP Demo Video]() | [Download MVP Demo Video]()
 
 ## Application Manuals
 
