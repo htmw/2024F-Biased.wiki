@@ -336,4 +336,4 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 ### Sprint 3
 
-[View Test Cases as PDF]() | [Download Test Cases as Excel Workbook]()
+[View Test Cases as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Application_Test_Cases/Sprint_3_test_cases.pdf) | [Download Test Cases as Excel Workbook]()https://github.com/htmw/2024F-Biased/blob/master/Documents/Application_Test_Cases/Sprint%203%20test%20cases.xlsx
