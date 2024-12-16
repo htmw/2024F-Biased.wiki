@@ -52,8 +52,7 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 ## Brainstorming Design
 <img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Project%20Design/Home%20Page%20Design.jpg" width="300" height="200">
-<img src="xxxxxx" width="300" height="200">
-<img src="xxxxxx" width="300" height="200">
+<img src="https://github.com/htmw/2024F-Biased/blob/master/Documents/Images/Project%20Design/Image%20Upload%20Page%20Design.jpg" width="300" height="200">
 
 ***
 
