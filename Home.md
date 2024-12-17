@@ -171,8 +171,8 @@ SkinLens is a web-based platform designed to provide fast and accurate diagnoses
 
 ### Deployment Manual
 
-1. [View Deployment Manual as PDF]()
-2. [Download Deployment Manual as Word Document]()
+1. [View Deployment Manual as PDF](https://github.com/htmw/2024F-Biased/blob/master/Documents/Installation%20Manual/Skinlens%20Installation%20Manual.pdf)
+2. [Download Deployment Manual as Word Document](https://github.com/htmw/2024F-Biased/blob/master/Documents/Installation%20Manual/Skinlens%20Installation%20Manual.docx)
 
 ### API Documentation
 
